@@ -1072,9 +1072,9 @@ struct protsel {
 #define MAX_ENDPOINT_NUM 8
 #endif
 #else
-#define MAX_BULKOUT_NUM 4
+#define MAX_BULKOUT_NUM 6
 #ifdef CONFIG_USB_HCI
-#define MAX_ENDPOINT_NUM 6
+#define MAX_ENDPOINT_NUM 8
 #endif
 #endif
 
